@@ -1,0 +1,19 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+ <head>
+  <title>elhacker.INFO - 404 página no encontrada - Descarga Curso, Manual, Tutorial o Libro not found</title>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="icon" href="/favicon.png">
+ </head>
+ <body>
+<style>
+      body { background-color: #eee; font-family: Geneve, Arial, Helvetica, sans-serif; font-size: 12px; }
+      a:link { color: #009; text-decoration: none; }
+      a:visited { color: #A78989; text-decoration: none; }
+      a:hover { color: #006; }
+   </style>
+   <center>
+      <h2>Error 404 (not found) - Página, recurso o descarga no encontrado</h2>
+<h3>[ <a href="/descargas.html">Index of contents</a> ]</h3>
+   </center>
+</body></html>
