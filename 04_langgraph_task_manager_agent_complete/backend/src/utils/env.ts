@@ -1,4 +1,7 @@
 import dotenv from "dotenv";
+import path from "path";
+// Load root .env first (shared API keys), then local .env (overrides)
+dotenv.config({ path: path.resolve(__dirname, "../../../../.env") });
 dotenv.config();
 
 import { z } from "zod";

@@ -98,7 +98,7 @@ async function helloOpenAI(): Promise<HelloOutput> {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) throw new Error("OpenAI api key is not present!");
 
-  const model = "llama-3.1-8b-instant";
+  const model = "gpt-4o-mini";
   const url = `https://api.openai.com/v1/chat/completions`;
 
   const response = await fetch(url, {

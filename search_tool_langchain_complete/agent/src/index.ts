@@ -1,4 +1,8 @@
-import "dotenv/config";
+import dotenv from "dotenv";
+import path from "path";
+// Load root .env first (shared API keys), then local .env (overrides)
+dotenv.config({ path: path.resolve(__dirname, "../../../.env") });
+dotenv.config();
 import express from "express";
 import cors from "cors";
 import { searchRouter } from "./routes/search_lcel";
